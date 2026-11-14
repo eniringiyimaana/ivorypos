@@ -1,0 +1,22 @@
+connect OK 11.4.10-MariaDB
+scratch db created
+executed_ok=134 failed=6
+STMT#77 FAIL: ALTER TABLE `activity_logs` MODIFY `id` int(11) NOT NULL AUTO_INCREMENT || SQLSTATE[42000]: Syntax error or access violation: 1075 Incorrect table definition; there can be only one auto column and it must be defined as a key
+STMT#135 FAIL: /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */ || SQLSTATE[42000]: Syntax error or access violation: 1231 Variable 'character_set_client' can't be set to the value of 'NULL'
+STMT#138 FAIL: /*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */ || SQLSTATE[42000]: Syntax error or access violation: 1231 Variable 'foreign_key_checks' can't be set to the value of 'NULL'
+STMT#139 FAIL: /*!40101 SET SQL_MODE=@OLD_SQL_MODE */ || SQLSTATE[42000]: Syntax error or access violation: 1231 Variable 'sql_mode' can't be set to the value of 'NULL'
+STMT#140 FAIL: /*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */ || SQLSTATE[42000]: Syntax error or access violation: 1231 Variable 'unique_checks' can't be set to the value of 'NULL'
+STMT#141 FAIL: /*!40111 SET SQL_NOTES=IFNULL(@OLD_SQL_NOTES, 1) */ || SQLSTATE[42000]: Syntax error or access violation: 1231 Variable 'sql_notes' can't be set to the value of '1'
+tables(28)=activity_logs,bill_items,bills,categories,company_settings,credit_note_items,credit_notes,customer_payments,customers,debit_note_items,debit_notes,debtor_payments,debtor_transaction_items,debtor_transactions,debtors,expense_categories,expenses,invoice_items,invoices,payment_methods,product_variants,products,purchase_order_items,purchase_orders,stock_movements,users,vendor_payments,vendors
+rows invoices=0
+rows invoice_items=0
+rows users=3
+rows debtors=4
+rows debtor_transactions=20
+rows debtor_transaction_items=59
+rows debtor_payments=5
+rows products=0
+rows customers=0
+dashboard_qry OK total={"total":"0.00","count":0}
+fk_count=55
+scratch db dropped - TEST PASSED (no MISSING, failed=0)

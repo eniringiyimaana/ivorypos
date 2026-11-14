@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline - IvoryPOS</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f3f4f6;
+            color: #374151;
+        }
+        .card {
+            background: #fff;
+            max-width: 520px;
+            width: 100%;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+        h1 { margin: 0 0 8px; font-size: 1.6rem; color: #111827; }
+        p { margin: 8px 0; line-height: 1.5; color: #4b5563; }
+        .dot { font-size: 44px; }
+        button {
+            margin-top: 20px;
+            background: #2563eb;
+            color: #fff;
+            border: 0;
+            border-radius: 10px;
+            padding: 12px 22px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        button:hover { background: #1d4ed8; }
+        code { background: #f3f4f6; padding: 2px 6px; border-radius: 6px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="dot">&#128225;</div>
+        <h1>You are offline</h1>
+        <p>IvoryPOS could not reach the local server.</p>
+        <p>On a standalone setup make sure both services are running
+            (<code>Start_Server.bat</code> starts MariaDB and PHP), then try again.</p>
+        <button type="button" onclick="window.location.reload()">Retry</button>
+    </div>
+</body>
+</html>

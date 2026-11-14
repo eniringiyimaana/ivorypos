@@ -1,0 +1,11 @@
+﻿
+Mode   Name            
+----   ----            
+d----- MariaDB         
+d----- MySQL           
+d----- PHP             
+d----- Xampp Projects  
+-a---- Start_Server.bat
+-a---- Xampp           
+
+

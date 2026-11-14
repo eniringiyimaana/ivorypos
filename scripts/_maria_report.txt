@@ -1,0 +1,15 @@
+﻿
+Mode   Name      
+----   ----      
+d----- bin       
+d----- data      
+d----- include   
+d----- lib       
+d----- share     
+-a---- COPYING   
+-a---- CREDITS   
+-a---- README.md 
+-a---- THIRDPARTY
+
+
+D:\LenovoSoftstore\MariaDB\data\my.ini

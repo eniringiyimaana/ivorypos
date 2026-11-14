@@ -1,0 +1,11 @@
+﻿No syntax errors detected in d:\LenovoSoftstore\Xampp Projects\ivorypos\index.php
+No syntax errors detected in d:\LenovoSoftstore\Xampp Projects\ivorypos\includes\config.php
+No syntax errors detected in d:\LenovoSoftstore\Xampp Projects\ivorypos\includes\database.php
+No syntax errors detected in d:\LenovoSoftstore\Xampp Projects\ivorypos\includes\functions.php
+No syntax errors detected in d:\LenovoSoftstore\Xampp Projects\ivorypos\includes\header.php
+No syntax errors detected in d:\LenovoSoftstore\Xampp Projects\ivorypos\includes\footer.php
+No syntax errors detected in d:\LenovoSoftstore\Xampp Projects\ivorypos\includes\pwa_register.php
+No syntax errors detected in d:\LenovoSoftstore\Xampp Projects\ivorypos\modules\auth\login.php
+No syntax errors detected in d:\LenovoSoftstore\Xampp Projects\ivorypos\modules\auth\logout.php
+No syntax errors detected in d:\LenovoSoftstore\Xampp Projects\ivorypos\scripts\system_check.php
+No syntax errors detected in d:\LenovoSoftstore\Xampp Projects\ivorypos\scripts\offline_converter.php

@@ -1,0 +1,45 @@
+﻿
+Mode   Name                  
+----   ----                  
+d----- dev                   
+d----- ext                   
+d----- extras                
+d----- lib                   
+-a---- brotlicommon.dll      
+-a---- brotlidec.dll         
+-a---- deplister.exe         
+-a---- glib-2.dll            
+-a---- gmodule-2.dll         
+-a---- gobject-2.dll         
+-a---- icudt71.dll           
+-a---- icuin71.dll           
+-a---- icuio71.dll           
+-a---- icuuc71.dll           
+-a---- libcrypto-3-x64.dll   
+-a---- libenchant2.dll       
+-a---- libpq.dll             
+-a---- libsasl.dll           
+-a---- libsodium.dll         
+-a---- libsqlite3.dll        
+-a---- libssh2.dll           
+-a---- libssl-3-x64.dll      
+-a---- license.txt           
+-a---- news.txt              
+-a---- nghttp2.dll           
+-a---- phar.phar.bat         
+-a---- pharcommand.phar      
+-a---- php-cgi.exe           
+-a---- php-win.exe           
+-a---- php.exe               
+-a---- php.ini               
+-a---- php.ini-development   
+-a---- php.ini-production    
+-a---- php8.dll              
+-a---- php8embed.lib         
+-a---- php8phpdbg.dll        
+-a---- phpdbg.exe            
+-a---- readme-redist-bins.txt
+-a---- README.md             
+-a---- snapshot.txt          
+
+

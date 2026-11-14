@@ -1,0 +1,19 @@
+{
+    "name": "IvoryPOS - Point of Sale",
+    "short_name": "IvoryPOS",
+    "description": "Offline-capable Point of Sale & Business Management System",
+    "start_url": "./index.php",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "any",
+    "background_color": "#f3f4f6",
+    "theme_color": "#2563eb",
+    "icons": [
+        {
+            "src": "assets/img/icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
